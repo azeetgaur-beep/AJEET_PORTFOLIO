@@ -1,19 +1,38 @@
-# React + Vite
+# Ajeet Gaur — Frontend, Design & Creative
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive personal portfolio showcasing my journey as a computer science student, frontend development work, and project case studies.
 
-Currently, two official plugins are available:
+**[Live portfolio](https://ajeetgaur-portfolio.vercel.app/)** · **[New creative portfolio](https://ajeetgaurdev.vercel.app/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Responsive homepage with visual storytelling, animated typography and motion.
+- Detailed project case studies and interactive galleries for AJR Smart Technology and ConnectE.
+- Academic journey, technical skills, photography and contact sections.
+- Client-side routing with React Router.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the ESLint configuration
+React · Vite · JavaScript · Tailwind CSS · Framer Motion · React Router
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# AJEET_PORTFOLIO
-# AJEET_PORTFOLIO
-# AJEET_PORTFOLIO
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Build and check
+
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+## Selected work
+
+- [AJR Smart Technology](https://ajeetgaur-portfolio.vercel.app/case-study/1): B2B industrial product sourcing interface, responsive catalog and quote-request workflows.
+- [ConnectE](https://ajeetgaur-portfolio.vercel.app/case-study/2): Frontend contributions to a customer engagement platform under senior mentorship.
+
+Built by [Ajeet Gaur](https://github.com/azeetgaur-beep).
